@@ -104,19 +104,22 @@ Make sure you have installed:
 
 ### 1. Clone the Repository
 
-```bash
-git clone https://github.com/<your-username>/<your-repository>.git
+bash
+```
+git clone https://github.com/muleypranav2007-web/CertiTrack_AI.git
 ```
 
 ### 2. Navigate to the Project
 
-```bash
-cd <your-repository>
+bash
+```
+cd CertiTrack_AI
 ```
 
 ### 3. Install Dependencies
 
-```bash
+bash
+```
 npm install
 ```
 
@@ -124,7 +127,8 @@ npm install
 
 Create a `.env` file in the root directory.
 
-```bash
+bash
+```
 cp .env.example .env
 ```
 
@@ -142,25 +146,28 @@ Configure the required environment variables:
 
 ### 5. Run the Development Server
 
-```bash
+bash
+```
 npm run dev
 ```
 
 Open your browser and visit:
 
-```text
+```
 http://localhost:3000
 ```
 
 ### 6. Build for Production
 
-```bash
+bash
+```
 npm run build
 ```
 
 ### 7. Preview Production Build
 
-```bash
+bash
+```
 npm run preview
 ```
 
