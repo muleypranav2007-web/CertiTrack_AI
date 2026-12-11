@@ -1,0 +1,8 @@
+{
+  "name": "Remix CertiTrack AI",
+  "description": "AI-powered certificate recognition, classification, difficulty analysis, duplicate detection, and ranking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
